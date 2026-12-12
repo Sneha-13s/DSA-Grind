@@ -1,0 +1,34 @@
+# Subsequence
+
+**Definition:** A subsequence is a sequence that we get by removing zero or more elements from the original string or array without changing the order of the remaining elements.
+
+### Important Points
+1. The order of elements must remain the same.
+2. We can skip any number of elements.
+3. Elements do not need to be next to each other.
+4. We cannot rearrange the elements.
+5. The original string is also its own subsequence.
+
+### Example
+
+Original String: `ABCDE`
+
+| Sequence | Result | Reason |
+|---|---|---|
+| ACE | Valid | Same order |
+| BDE | Valid | Same order |
+| ABDE | Valid | We skipped C |
+| AEC | Invalid | Order changed |
+| ECA | Invalid | Order changed |
+
+### Subsequence vs Substring
+
+- **Subsequence:** We can skip elements, but their order must remain the same.
+- **Substring:** Characters must be continuous, without skipping.
+
+### How to identify a subsequence?
+- Check whether all required characters are present.
+- Check whether they appear in the correct order.
+- Two Pointers is a common way to check a subsequence.
+
+**Time Complexity:** O(n) using Two Pointers.
